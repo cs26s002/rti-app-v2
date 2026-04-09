@@ -20,7 +20,7 @@ let applicationIdCounter = 1;
 app.get("/api/health", (req, res) => {
   res.json({
     status: "ok",
-    message: "RTIForge API is running",
+    message: "RTI API is running",
     timestamp: new Date().toISOString(),
   });
 });
@@ -125,7 +125,7 @@ app.get("/api/applications/:id", (req, res) => {
 // START SERVER
 // ==========================================
 app.listen(PORT, () => {
-  console.log(`RTIForge API server running on http://localhost:${PORT}`);
+  console.log(`RTI API server running on http://localhost:${PORT}`);
   console.log("Available endpoints:");
   console.log("  GET    /api/health");
   console.log("  GET    /api/authorities");

@@ -1,7 +1,7 @@
 {
   "name": "rtiforge-backend",
   "version": "1.0.0",
-  "description": "RTIForge Express API Backend",
+  "description": "RTI Express API Backend",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",

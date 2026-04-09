@@ -25,7 +25,7 @@ const Navbar = ({ activeTab, onTabChange }: NavbarProps) => {
             <FileText className="w-5 h-5 text-primary-foreground" />
           </div>
           <span className="font-display font-bold text-lg text-foreground">
-            RTI<span className="text-primary">Forge</span>
+            RTI<span className="text-primary">App</span>
           </span>
         </div>
 

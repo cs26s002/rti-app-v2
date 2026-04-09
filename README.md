@@ -1,4 +1,4 @@
-# RTIForge — RTI/FOI Request Generator Platform
+# RTIApp — RTI/FOI Request Generator Platform
 
 **Building Transparency Through Guided Right to Information Applications**
 
@@ -6,7 +6,7 @@
 
 ## 📋 Project Description
 
-RTIForge is a web-based platform that simplifies the Right to Information (RTI) filing process for Indian citizens. It provides a step-by-step guided wizard to generate legally compliant RTI applications validated against the RTI Act, 2005.
+RTI App is a web-based platform that simplifies the Right to Information (RTI) filing process for Indian citizens. It provides a step-by-step guided wizard to generate legally compliant RTI applications validated against the RTI Act, 2005.
 
 **Novel Contribution:** This project applies Software Engineering (SE) quality metrics — specifically ISO/IEC 25010 Software Quality Model — to measure and visualize government transparency. Every RTI request is treated as a "test case" for government services, and response quality is measured using SE concepts:
 

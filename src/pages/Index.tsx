@@ -25,7 +25,7 @@ const Index = () => {
       {/* Footer */}
       <footer className="border-t border-border py-8 mt-10">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          <p className="font-display font-semibold text-foreground mb-1">RTIForge</p>
+          <p className="font-display font-semibold text-foreground mb-1">RTI App</p>
           <p>RTI/FOI Request Generator Platform — Building Transparency Through Guided Right to Information Applications</p>
           <p className="mt-2">
             Research: Applying Software Testing Concepts to Measure Government Transparency

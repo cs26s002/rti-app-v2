@@ -1,6 +1,6 @@
-# RTIForge Backend API
+# RTI Backend API
 
-Basic Express.js REST API for the RTIForge platform.
+Basic Express.js REST API for the RTI platform.
 
 ## Setup
 
